@@ -1,4 +1,4 @@
-### [Home](/ChickenDevs/webcast/wiki)
+### [Home](../)
 
 # Setup
-[Images](/ChickenDevs/webcast/wiki/Images)
+[Images](../Images)
