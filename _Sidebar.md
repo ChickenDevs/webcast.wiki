@@ -1,4 +1,4 @@
-### [Home](../)
+### [Home](.)
 
 # Setup
-[Images](../Images)
+[Images](Images)
