@@ -2,9 +2,3 @@
 
 # Setup
 Links
-
-# Debugging
-Links
-
-# FAQ
-Links
