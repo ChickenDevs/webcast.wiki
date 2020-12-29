@@ -1,3 +1,5 @@
+If you want to be able to control everything that goes into the Pi, here is the instructions to build it from scratch.
+
 We recommend choosing the smallest SD card possible. This will help to speed up image creation.
 
 
