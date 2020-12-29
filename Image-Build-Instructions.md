@@ -46,6 +46,6 @@ We recommend choosing the smallest SD card possible. This will help to speed up 
     * Replace the `of=` entry with the desired destination
     * i.e. `sudo dd bs=4M if=/dev/sde of=/data/pi/webcast-ffmpeg-pi4.img`
 17. Shrink the resulting image and prepare it to for distribution
-    * Install [PiShrink](https://github.com/Drewsif/PiShrink) on the Linux system being used to prepare the image and use it to shrink and prepare the image
+    * Install [PiShrink](https://github.com/Drewsif/PiShrink) on the Linux system being used to capture the image and use it to shrink and prepare the image
     * i.e. `sudo pishrink.sh -zap /data/pi/webcast-ffmpeg-pi4.img`
     * The resulting in the above example would be `/data/pi/webcast-ffmpeg-pi4.img.gz` which is ready for distribution
