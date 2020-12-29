@@ -48,4 +48,4 @@ We recommend choosing the smallest SD card possible. This will help to speed up 
 17. Shrink the resulting image and prepare it to for distribution
     * Install [PiShrink](https://github.com/Drewsif/PiShrink) on the Linux system being used to capture the image and use it to shrink and prepare the image
     * i.e. `sudo pishrink.sh -zap /data/pi/webcast-ffmpeg-pi4.img`
-    * The resulting in the above example would be `/data/pi/webcast-ffmpeg-pi4.img.gz` which is ready for distribution
+    * The resulting file in the above example would be `/data/pi/webcast-ffmpeg-pi4.img.gz` which is ready for distribution
