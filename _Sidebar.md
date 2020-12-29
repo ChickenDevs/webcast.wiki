@@ -1,6 +1,5 @@
 ### [Home](.)
 
 # Setup
-[Images](Images)
-
-[Image Build Instructions](Image-Build-Instructions)
+- [Images](Images)
+- [Image Build Instructions](Image-Build-Instructions)
