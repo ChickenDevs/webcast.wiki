@@ -19,8 +19,7 @@ We recommend choosing the smallest SD card possible. This will help to speed up 
     - Run `sudo userdel ubuntu`
     - Run `sudo rm -r /home/ubuntu`
 1. Update networking config
-    * Run `sudo vi /etc/cloud/cloud.cfg.d/99-disable-network-config.cfg`
-        * Add `network: {config: disabled}` to the new file
+    * Run `echo network: {config: disabled} | sudo tee /etc/cloud/cloud.cfg.d/99-disable-network-config.cfg > /dev/null`
     * Run `sudo mv /etc/netplan/50-could-init.yaml /etc/netplan/50-webcast-pi.yaml`
     * Run `sudo vi /etc/netplan/50-webcast-pi.yaml` and edit the file to look like the following:
     ```
@@ -51,8 +50,8 @@ We recommend choosing the smallest SD card possible. This will help to speed up 
 1. Run `sudo dd bs=4M if=/path/to/microSD of=/path/to/output.img`
     * Replace the `if=` entry with the correct reference to the microSD card
     * Replace the `of=` entry with the desired destination
-    * i.e. `sudo dd bs=4M if=/dev/sde of=/data/pi/webcast-ffmpeg-pi4.img`
+    * i.e. `sudo dd bs=4M if=/dev/sde of=/data/backups/pi/webcast-pi4.img`
 1. Shrink the resulting image and prepare it to for distribution
     * Install [PiShrink](https://github.com/Drewsif/PiShrink) on the Linux system being used to capture the image and use it to shrink and prepare the image
-    * i.e. `sudo pishrink.sh -za /data/pi/webcast-ffmpeg-pi4.img`
-    * The resulting file in the above example would be `/data/pi/webcast-ffmpeg-pi4.img.gz` which is ready for distribution
+    * i.e. `sudo pishrink.sh -za /data/backups/pi/webcast-pi4.img`
+    * The resulting file in the above example would be `/data/backups/pi/webcast-pi4.img.gz` which is ready for distribution
