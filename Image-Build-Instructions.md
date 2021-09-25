@@ -1,7 +1,6 @@
-If you want to be able to control everything that goes into the Pi, here is the instructions to build it from scratch.
+If you want to be able to control everything that goes into the Pi, here are the instructions to build it from scratch.
 
 We recommend choosing the smallest SD card possible. This will help to speed up image creation.
-
 
 1. Download the [Raspberry Pi Imager](https://www.raspberrypi.org/software/).
 1. Click `Choose OS`, `Ubuntu`, then `Ubuntu Server 20.10 (RPi 3/4/400)`(Make sure you get the 64-bit).
@@ -38,7 +37,7 @@ We recommend choosing the smallest SD card possible. This will help to speed up 
     - Run `cd webcast`
     - Run `sh setup.sh`
 1. Clean up the image as needed, for example:
-    * `sudo apt autoremove -y`
+    * `sudo apt --purge autoremove -y`
     * `sudo apt autoclean -y`
     * `sudo rm -rf /tmp/*`
 1. Fill the empty space with zeros to maximize compression
